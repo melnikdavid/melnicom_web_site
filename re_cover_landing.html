@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RE:COVER – להקת קאברים | הזמנת הופעה</title>
+  <meta name="description" content="RE:COVER – הרכב קאברים לרוק קלאסי עברי ולועזי באזור השרון. הופעות לבתי קפה, ברים, מועדונים, משרדים ואירועים פרטיים. צרו קשר להזמנה!" />
+  <meta property="og:title" content="RE:COVER – להקת קאברים" />
+  <meta property="og:description" content="הופעת רוק חיה ומקפיצה לאירועים ומקומות בילוי. צרו קשר להזמנה!" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="images/recover_band.jpg" />
+  <meta name="theme-color" content="#1a1a1a" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0b0d10;
+      --panel: #12151a;
+      --panel-2: #171b22;
+      --text: #e9f0f1;
+      --muted: #a9b2b4;
+      --accent: #79ff83; /* ניאון ירקרק */
+      --accent-2: #22ffc4; /* טורקיז משני */
+      --danger: #ff4d4d;
+      --shadow: 0 10px 30px rgba(0,0,0,.55);
+      --radius: 18px;
+    }
+    * { box-sizing: border-box }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      font-family: 'Heebo', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background: radial-gradient(1200px 800px at 80% -10%, #122, transparent 60%),
+                  radial-gradient(900px 700px at -10% 120%, #111822, transparent 60%),
+                  var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none }
+    img { max-width: 100%; height: auto; display: block }
+
+    .container { width: min(1200px, 92%); margin: 0 auto }
+
+    /* ======= HERO ======= */
+    header.hero { position: relative; padding: 28px 0 60px }
+    .brand-bar { display:flex; align-items:center; justify-content:space-between; gap:16px }
+    .logo {
+      display:flex; align-items:center; gap:14px;
+      font-weight:900; letter-spacing:.6px; font-size: clamp(24px, 3.3vw, 44px);
+    }
+    .logo .tag { color: var(--accent); text-shadow: 0 0 16px color-mix(in oklab, var(--accent) 60%, transparent) }
+    .cta-top { display:flex; gap:10px; flex-wrap:wrap }
+    .btn { border:1px solid #2a2f36; background: linear-gradient(180deg, #1b2027, #14181f);
+           color: var(--text); padding: 12px 18px; border-radius: 12px; box-shadow: var(--shadow);
+           display:inline-flex; align-items:center; gap:10px; transition: .2s transform, .2s border-color, .2s box-shadow }
+    .btn:hover { transform: translateY(-2px); border-color: color-mix(in oklab, var(--accent) 35%, #2a2f36) }
+    .btn.primary { border-color: color-mix(in oklab, var(--accent) 50%, #2a2f36);
+                   background: radial-gradient(120% 120% at 70% -30%, color-mix(in oklab, var(--accent) 12%, transparent), transparent 33%),
+                               linear-gradient(180deg, #152018, #12151a);
+                   box-shadow: 0 0 0 1px color-mix(in oklab, var(--accent) 25%, transparent), 0 12px 26px rgba(0,0,0,.45) }
+    .btn.whatsapp { border-color: #1f4037; }
+
+    .hero-grid { display:grid; grid-template-columns: 1.05fr .95fr; gap: 28px; margin-top: 36px; align-items: center }
+    .hero-card {
+      background: linear-gradient(180deg, #12161d, #0f1217);
+      border: 1px solid #242a33; border-radius: var(--radius); padding: 18px; box-shadow: var(--shadow);
+    }
+    .hero-card img { border-radius: calc(var(--radius) - 6px); filter: saturate(1.05) contrast(1.06) }
+
+    .hero-copy h1 { font-size: clamp(30px, 5.6vw, 58px); line-height:1.08; margin: 0 0 12px; font-weight:900 }
+    .hero-copy h1 .glow { color: var(--accent); text-shadow: 0 0 18px color-mix(in oklab, var(--accent) 50%, transparent) }
+    .hero-copy p.lead { color: var(--muted); font-size: clamp(16px, 1.9vw, 20px); margin: 0 0 18px }
+    .tick { color: var(--accent); margin-inline-start: 6px }
+    .bullets { display:grid; gap:8px; margin: 16px 0 20px }
+
+    /* ======= STRIP ======= */
+    .strip { margin: 36px 0 20px; background: linear-gradient(90deg, rgb(15 255 182 / .14), transparent 35%, transparent 65%, rgb(121 255 131 / .18)); border: 1px solid #27313a; border-left: none; border-right: none }
+    .strip .container { display:flex; gap: 18px; flex-wrap: wrap; justify-content: center; padding: 10px 0; color: #b7c0c3 }
+    .strip b { color: var(--text) }
+
+    /* ======= SECTIONS ======= */
+    section { padding: 52px 0 }
+    .section-title { font-size: clamp(22px, 3vw, 32px); margin: 0 0 16px }
+    .section-sub { color: var(--muted); margin: 0 0 28px }
+
+    .cards { display:grid; grid-template-columns: repeat(3, 1fr); gap: 18px }
+    .card { background: linear-gradient(180deg, var(--panel), var(--panel-2)); border:1px solid #232a33; padding: 22px; border-radius: var(--radius); box-shadow: var(--shadow) }
+    .card h3 { margin: 0 0 8px }
+    .card p { margin: 0; color: var(--muted) }
+
+    /* ======= SETLIST ======= */
+    details { background: linear-gradient(180deg, #12161c, #0f1419); border:1px solid #26303a; padding: 16px 18px; border-radius: 14px; box-shadow: var(--shadow) }
+    summary { cursor: pointer; font-weight:700 }
+    .setlist { display:grid; grid-template-columns: repeat(2,1fr); gap: 8px 18px; margin-top: 12px }
+
+    /* ======= CONTACT ======= */
+    .contact { display:grid; grid-template-columns: 1.1fr .9fr; gap: 24px; align-items: start }
+    .contact .panel { background: linear-gradient(180deg, #12161d, #0f1217); border:1px solid #27313a; border-radius: var(--radius); padding: 22px; box-shadow: var(--shadow) }
+    .contact a.btn { font-weight:600 }
+    .contact-list { display:grid; gap: 10px; margin-top: 12px }
+    .tel { font-size: 18px }
+
+    form { display:grid; gap: 12px }
+    label { font-weight:600 }
+    input, select, textarea { background:#0d1116; color:var(--text); border:1px solid #2a3440; border-radius: 12px; padding: 12px 14px; font: inherit }
+    textarea { min-height: 120px; resize: vertical }
+
+    /* ======= FOOTER ======= */
+    footer { padding: 36px 0 60px; color:#9aa3a7 }
+    .small { font-size: 14px }
+
+    /* ======= RESPONSIVE ======= */
+    @media (max-width: 980px){
+      .hero-grid { grid-template-columns: 1fr; }
+      .contact { grid-template-columns: 1fr; }
+      .cards { grid-template-columns: 1fr 1fr }
+      .setlist { grid-template-columns: 1fr }
+    }
+    @media (max-width: 640px){
+      .cards { grid-template-columns: 1fr }
+      .cta-top { width: 100% }
+      .btn { width: 100%; justify-content:center }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MusicGroup",
+    "name": "RE:COVER",
+    "genre": ["Rock", "Classic Rock", "Hebrew Rock", "Covers"],
+    "areaServed": "אזור השרון, ישראל",
+    "image": "images/recover_band.jpg",
+    "telephone": ["+972-50-728-8800", "+972-50-642-9976"],
+    "sameAs": []
+  }
+  </script>
+</head>
+<body>
+  <header class="hero">
+  
+    <div class="container">
+      <div class="brand-bar">
+        <div class="logo" aria-label="RE:COVER Band">
+		<img class="logo-img" src="images/recover.jpg" width="150" alt="לוגו הלהקה RE:COVER" />
+          <span class="tag">RE:COVER</span>
+          <span style="font-weight:500;color:#b7c0c3;font-size:24px">להקת קאברים</span>
+        </div>
+        <nav class="cta-top" aria-label="Primary">
+          <a class="btn" href="#about">מי אנחנו</a>
+          <a class="btn" href="#setlist">סט־ליסט</a>
+          <a class="btn primary" href="#contact">להזמנת הופעה</a>
+        </nav>
+      </div>
+
+      <div class="hero-grid">
+        <div class="hero-card" aria-label="תמונת הלהקה בהופעה">
+          <img src="images/recover_band.jpg" alt="RE:COVER – תמונה מהופעה חיה" />
+        </div>
+        <div class="hero-copy">
+          <h1>
+            להקת קאברים <span class="glow">רוק ופופ</span><br/>
+            לכל האירועים ומקומות הבילוי
+          </h1>
+          <p class="lead">
+            הרכב אנרגטי מאזור השרון שמרים את הקהל עם להיטי רוק עבריים ולועזיים –
+            מושלם לברים, מועדונים, אירועי חברה ובתי קפה.
+          </p>
+          <div class="bullets">
+            <div>✔︎ לביטלס, דיויד בואי, אלטון ג'ון, אביב גפן, משינה, כוורת ועוד</div>
+            <div>✔︎ סט־ליסט מותאם לקהל ולחלל</div>
+            <div>✔︎ ציוד סאונד והגברה לפי הצורך</div>
+          </div>
+          <div class="cta-top">
+            <a class="btn primary" href="#contact">סגור תאריך</a>
+            <a class="btn whatsapp" href="https://wa.me/972507288800" target="_blank" rel="noopener">וואטסאפ לדוד</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="strip">
+    <div class="container small">
+      <span>🎤 <b>RE:COVER</b> – רוק קלאסי עברי/לועזי |</span>
+      <span>אזורים: השרון והמרכז |</span>
+      <span>מתאים ל: ברים, מועדונים, אירועים עסקיים ופרטיים</span>
+    </div>
+  </div>
+
+  <main>
+    <section id="about">
+      <div class="container">
+        <h2 class="section-title">מי אנחנו</h2>
+        <p class="section-sub">הרכב קאברים בועט שמבצע נאמן למקור – עם ניחוח עדכני שמרים רחבה. אנחנו מגיעים כשאתם צריכים אותנו: הופעה מלאה, סטים מקוצרים לליין־אפ, או אקוסטי לאירוע אינטימי.</p>
+        <div class="cards" role="list">
+          <article class="card" role="listitem">
+            <h3>מתאימים את ההופעה למקום</h3>
+            <p>סאונד מאוזן, ווליום נכון והפעלה חכמה של הקהל – כדי שתישמעו מעולה אבל גם תנהלו ערב רגוע ונעים.</p>
+          </article>
+          <article class="card" role="listitem">
+            <h3>סט־ליסט מנצח</h3>
+            <p>להיטים גדולים מכל הזמנים – מהקלאסיקות של הביטלס ועד רוק ישראלי אהוב. אפשר לבנות איתנו רשימה מותאמת.</p>
+          </article>
+          <article class="card" role="listitem">
+            <h3>גמישים לצרכים שלכם</h3>
+            <p>אירוע חברה? ערב קונספט? פתיחת ליין? נבנה יחד חבילה – כולל ציוד הגברה/תאורה במידת הצורך.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+
+    <section id="contact">
+      <div class="container contact">
+        <div class="panel">
+          <h2 class="section-title">דברו איתנו</h2>
+          <p class="section-sub">נשמח לסגור אתכם תאריך ולהתאים הופעה בדיוק לאירוע שלכם.</p>
+          <div class="contact-list">
+            <div class="tel">📞 דוד: <a href="tel:+972507288800" dir = "ltr">050‑7288800</a> · <a href="https://wa.me/972507288800" target="_blank" rel="noopener">וואטסאפ</a></div>
+            <div class="tel">📞 אהרון: <a href="tel:+972506429976"  dir = "ltr">050‑6429976</a> · <a href="https://wa.me/972506429976" target="_blank" rel="noopener">וואטסאפ</a></div>
+          </div>
+          <div style="margin-top:14px; display:flex; gap:10px; flex-wrap:wrap">
+            <a class="btn primary" href="tel:+972507288800">שיחה מיידית</a>
+            <a class="btn whatsapp" href="https://wa.me/972507288800?text=%D7%94%D7%99%D7%99%20RE%3ACOVER%2C%20אשמח%20לבדוק%20תאריך%20ופרטים%20להופעה" target="_blank" rel="noopener">הודעת וואטסאפ</a>
+          </div>
+        </div>
+        <div class="panel">
+          <h3 style="margin-top:0">פרטיים במייל</h3>
+          <p class="small"></p>
+          <form id="mailForm">
+            <label for="name">שם מלא</label>
+            <input id="name" name="name" required placeholder="שם איש הקשר" />
+
+            <label for="venue">שם המקום/אירוע</label>
+            <input id="venue" name="venue" placeholder="לדוגמה: בר קפה תל אביב" />
+
+            <label for="date">תאריך משוער</label>
+            <input id="date" name="date" type="date" />
+
+            <label for="message">הודעה</label>
+            <textarea id="message" name="message" placeholder="כמה אורחים? ציוד קיים? בקשות מיוחדות?"></textarea>
+
+            <button class="btn primary" type="submit">פתח מייל להזמנה</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container small">
+      © <span id="year"></span> RE:COVER · כל הזכויות שמורות · עיצוב: דוד מלניק
+    </div>
+  </footer>
+
+  <script>
+    // שנה נוכחית
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // טופס mailto סטטי
+    const form = document.getElementById('mailForm');
+    form?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = encodeURIComponent(document.getElementById('name').value.trim());
+      const venue = encodeURIComponent(document.getElementById('venue').value.trim());
+      const date = encodeURIComponent(document.getElementById('date').value);
+      const message = encodeURIComponent(document.getElementById('message').value.trim());
+
+      const subject = encodeURIComponent('בקשת הצעת מחיר / הזמנת הופעה – RE:COVER');
+      const body = encodeURIComponent(`שלום RE:COVER,\n\nשמי: ${decodeURIComponent(name)}\nמקום/אירוע: ${decodeURIComponent(venue)}\nתאריך משוער: ${decodeURIComponent(date)}\n\nפרטים נוספים: ${decodeURIComponent(message)}\n\nנייד לחזרה: `);
+
+      // ניתן לשנות לאימייל שאתה רוצה
+      const to = 'booking@recover-band.example';
+      window.location.href = `mailto:${to}?subject=${subject}&body=${body}`;
+    });
+  </script>
+</body>
+</html>

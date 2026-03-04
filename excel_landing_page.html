@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>קורס אקסל בסיסי - דוד מלניק</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .hero .subtitle {
+            font-size: 1.4rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+        
+        .hero .cta-main {
+            background: #ff6b6b;
+            color: white;
+            padding: 18px 40px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.3rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 25px rgba(255, 107, 107, 0.3);
+        }
+        
+        .hero .cta-main:hover {
+            background: #ff5252;
+            transform: translateY(-3px);
+            box-shadow: 0 12px 35px rgba(255, 107, 107, 0.4);
+        }
+        
+        .main-content {
+            background: white;
+            padding: 80px 0;
+        }
+        
+        .section {
+            margin-bottom: 80px;
+        }
+        
+        .section h2 {
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 50px;
+            color: #2c3e50;
+            position: relative;
+        }
+        
+        .section h2:after {
+            content: '';
+            width: 80px;
+            height: 4px;
+            background: #667eea;
+            display: block;
+            margin: 20px auto;
+            border-radius: 2px;
+        }
+        
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+        
+        .benefit-card {
+            background: #f8f9fa;
+            padding: 40px 30px;
+            border-radius: 15px;
+            text-align: center;
+            transition: transform 0.3s ease;
+            border: 2px solid transparent;
+        }
+        
+        .benefit-card:hover {
+            transform: translateY(-10px);
+            border-color: #667eea;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+        }
+        
+        .benefit-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            color: #667eea;
+        }
+        
+        .benefit-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            color: #2c3e50;
+        }
+        
+        .modules-container {
+            background: #f8f9fa;
+            padding: 50px;
+            border-radius: 20px;
+            margin-top: 40px;
+        }
+        
+        .modules-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 25px;
+        }
+        
+        .module {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            border-right: 5px solid #667eea;
+            transition: all 0.3s ease;
+        }
+        
+        .module:hover {
+            transform: translateX(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+        }
+        
+        .module-number {
+            background: #667eea;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        
+        .module h4 {
+            font-size: 1.2rem;
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+        
+        .pricing-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+        
+        .pricing-card {
+            background: white;
+            color: #333;
+            max-width: 500px;
+            margin: 0 auto;
+            padding: 50px 40px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+        }
+        
+        .price {
+            font-size: 4rem;
+            font-weight: 700;
+            color: #667eea;
+            margin: 20px 0;
+        }
+        
+        .price-currency {
+            font-size: 2rem;
+        }
+        
+        .included-list {
+            list-style: none;
+            margin: 30px 0;
+        }
+        
+        .included-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+            position: relative;
+            padding-right: 30px;
+        }
+        
+        .included-list li:before {
+            content: '✓';
+            color: #28a745;
+            font-weight: bold;
+            position: absolute;
+            right: 0;
+        }
+        
+        .instructor-section {
+            background: #2c3e50;
+            color: white;
+            padding: 80px 0;
+        }
+        
+        .instructor-content {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 60px;
+            align-items: center;
+        }
+        
+        .instructor-image {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background: #34495e;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            color: #ecf0f1;
+        }
+        
+        .instructor-info h3 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: #ecf0f1;
+        }
+        
+        .guarantee {
+            background: #28a745;
+            color: white;
+            padding: 60px 0;
+            text-align: center;
+        }
+        
+        .guarantee h3 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+        
+        .cta-final {
+            background: #ff6b6b;
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+        
+        .cta-button {
+            background: white;
+            color: #ff6b6b;
+            padding: 20px 50px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.5rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+        }
+        
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .instructor-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            
+            .modules-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <section class="hero">
+        <div class="container">
+            <h1>למד אקסל מהיסודות</h1>
+            <p class="subtitle">הקורס המקיף ביותר למתחילים מוחלטים - מאפס ועד מומחה</p>
+            <button class="cta-main" onclick="scrollToPricing()">התחל עכשיו ב-₪130 בלבד!</button>
+        </div>
+    </section>
+
+    <main class="main-content">
+        <div class="container">
+            <section class="section">
+                <h2>למה לבחור בקורס הזה?</h2>
+                <div class="benefits-grid">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">🎯</div>
+                        <h3>מותאם למתחילים</h3>
+                        <p>הקורס בנוי במיוחד לאנשים ללא כל ידע קודם באקסל. נתחיל מהבסיס המוחלט ונתקדם צעד אחר צעד.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon">💼</div>
+                        <h3>מיועד לסביבת העבודה</h3>
+                        <p>כל התכנים מותאמים לצרכי אנשי משרד ועובדים. תלמד בדיוק מה שתצטרך בעבודה היומיומית.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon">⚡</div>
+                        <h3>תוצאות מיידיות</h3>
+                        <p>כבר לאחר השיעורים הראשונים תוכל לבצע משימות בסיסיות באקסל ולחסוך זמן בעבודה.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon">📚</div>
+                        <h3>למידה מעשית</h3>
+                        <p>עם קבצי תרגול אמיתיים ודוגמאות מהחיים. תתרגל על מצבים שתפגוש בעבודה.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon">🏆</div>
+                        <h3>תעודת סיום</h3>
+                        <p>קבל תעודת סיום רשמית שתוכל להציג במקום העבודה או בקורות החיים שלך.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon">⏰</div>
+                        <h3>גישה לשנתיים</h3>
+                        <p>תוכל לחזור לחומרים כמה פעמים שתרצה במשך שנתיים מרגע הרכישה.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2>מה תלמד בקורס?</h2>
+                <p style="text-align: center; font-size: 1.2rem; margin-bottom: 40px;">
+                    15 שיעורים מקיפים שיקנו לך את כל הבסיסים הדרושים לעבודה יעילה עם אקסל
+                </p>
+                <div class="modules-container">
+                    <div class="modules-grid">
+                        <div class="module">
+                            <div class="module-number">1</div>
+                            <h4>מבוא לאקסל</h4>
+                            <p>הכרת התוכנה, פתיחה ושמירה של קבצים, מבנה התוכנה וגליונות עבודה</p>
+                        </div>
+                        <div class="module">
+                            <div class="module-number">2</div>
+                            <h4>עיצוב טקסט</h4>
+                            <p>העתקה, הדבקה, שינוי צבעים, גבולות, יישור טקסט ומזג תאים</p>
+                        </div>
+                        <div class="module">
+                            <div class="module-number">3</div>
+                            <h4>עיצוב מספרים ותאריכים</h4>
+                            <p>הוספה ומחיקה של שורות ועמודות, מילוי סדרות וניהול תאים</p>
+                        </div>
+                        <div class="module">
+                            <div class="module-number">4</div>
+                            <h4>עיצוב מותנה</h4>
+                            <p>סרגל צבעים, ערכות סמלים, כללי סימון והדגשת ערכים כפולים</p>
+                        </div>
+                        <div class="module">
+                            <div class="module-number">5</div>
+                            <h4>סינון ומיון</h4>
+                            <p>ארגון והצגת נתונים בצורה יעילה ומותאמת לצרכים שלך</p>
+                        </div>
+                        <div class="module">
+                            <div class="module-number">6</div>
+                            <h4>נוסחאות בסיסיות</h4>
+                            <p>כתיבת נוסחאות, העתקה וכתובות יחסיות - הבסיס לכל עבודה באקסל</p>
+                        </div>
+                        <div class="module">
+                            <div class="module-number">7</div>
+                            <h4>פונקציות מתמטיות</h4>
+                            <p>SUM, Average, Min, Max, Count - הפונקציות החשובות ביותר</p>
+                        </div>
+                        <div class="module">
+                            <div class="module-number">8</div>
+                            <h4>ניקוי וארגון נתונים</h4>
+                            <p>הסרת כפילויות, רשימות נפתחות, טקסט לעמודות וסיכומי ביניים</p>
+                        </div>
+                        <div class="module">
+                            <div class="module-number">9</div>
+                            <h4>טבלאות דינמיות</h4>
+                            <p>יצירת טבלאות מקצועיות לניתוח נתונים יעיל</p>
+                        </div>
+                        <div class="module">
+                            <div class="module-number">10</div>
+                            <h4>תרשימים וגרפים</h4>
+                            <p>הצגה ויזואלית של נתונים ביצירת תרשימים מקצועיים</p>
+                        </div>
+                        <div class="module">
+                            <div class="module-number">11</div>
+                            <h4>ניהול גליונות</h4>
+                            <p>פיצול מסך, הקפאת כותרות, הסתרת עמודות וחיפוש מתקדם</p>
+                        </div>
+                        <div class="module">
+                            <div class="module-number">12</div>
+                            <h4>פונקציית IF</h4>
+                            <p>התניה בסיסית ומתקדמת, תנאים מקוננים לקבלת החלטות אוטומטיות</p>
+                        </div>
+                        <div class="module">
+                            <div class="module-number">13</div>
+                            <h4>פונקציות מתקדמות</h4>
+                            <p>Countif, Sumif, Averageif והגרסאות המתקדמות שלהן</p>
+                        </div>
+                        <div class="module">
+                            <div class="module-number">14</div>
+                            <h4>Pivot Table</h4>
+                            <p>יצירת דוחות דינמיים מתקדמים לניתוח נתונים מורכבים</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <section class="instructor-section">
+        <div class="container">
+            <div class="instructor-content">
+                <div class="instructor-image">👨‍🏫</div>
+                <div class="instructor-info">
+                    <h3>דוד מלניק</h3>
+                    <p style="font-size: 1.3rem; line-height: 1.8;">
+                        <strong>20 שנות ניסיון בהדרכה</strong><br>
+                        מרצה מנוסה עם מאות תלמידים מרוצים. דוד מתמחה בהעברת ידע מורכב בצורה פשוטה וברורה, 
+                        ומתאים את השיעורים לקצב ולצרכים של כל תלמיד. 
+                        <br><br>
+                        <strong>הגישה שלי:</strong> למידה מעשית עם דגש על יישום מיידי בסביבת העבודה. 
+                        כל תלמיד יוצא עם כלים שהוא באמת יכול להשתמש בהם מיד.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="pricing-section" id="pricing">
+        <div class="container">
+            <h2>השקעה חכמה בעתיד המקצועי שלך</h2>
+            <div class="pricing-card">
+                <h3>קורס אקסל בסיסי</h3>
+                <div class="price">₪130</div>
+                <p style="margin-bottom: 30px; font-size: 1.1rem;">תשלום חד פעמי - ללא עלויות נוספות</p>
+                
+                <ul class="included-list">
+                    <li>15 שיעורי וידיו מקיפים</li>
+                    <li>קבצי תרגול לכל שיעור</li>
+                    <li>תעודת סיום רשמית</li>
+                    <li>גישה למשך שנתיים מלאות</li>
+                    <li>התחלה מיידית לאחר הרכישה</li>
+                    <li>תמיכה טכנית</li>
+                </ul>
+                
+                <button class="cta-button" onclick="purchase()">קנה עכשיו ותתחיל מיד!</button>
+                <p style="margin-top: 20px; font-size: 0.9rem; color: #666;">
+                    💡 בעלות של פחות מ-₪9 לשיעור - השקעה שתחזיר את עצמה כבר בחודש הראשון!
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="guarantee">
+        <div class="container">
+            <h3>🛡️ אחריות מלאה על שביעות הרצון</h3>
+            <p style="font-size: 1.2rem;">אם תגלה שהקורס לא מתאים לך, נחזיר לך את הכסף מלא תוך 30 יום. ללא שאלות.</p>
+        </div>
+    </section>
+
+    <section class="cta-final">
+        <div class="container">
+            <h2 style="margin-bottom: 30px;">מוכן להפוך למומחה אקסל?</h2>
+            <p style="font-size: 1.3rem; margin-bottom: 40px;">
+                הצטרף לאלפי תלמידים שכבר שיפרו את הכישורים שלהם ואת הקריירה שלהם
+            </p>
+            <button class="cta-button" onclick="purchase()">
+                התחל את המסע שלך עכשיו - ₪130
+            </button>
+            <p style="margin-top: 30px; font-size: 1rem;">
+                ⚡ התחלה מיידית | 🎓 תעודת סיום | 📞 תמיכה מלאה
+            </p>
+        </div>
+    </section>
+
+    <script>
+        function scrollToPricing() {
+            document.getElementById('pricing').scrollIntoView({ 
+                behavior: 'smooth' 
+            });
+        }
+        
+        function purchase() {
+            window.open('https://pages.greeninvoice.co.il/payments/links/525f1d78-a3f6-4f45-87c1-3ae164506c8b', '_blank');
+        }
+        
+        // אנימציות כניסה
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+        
+        // הוספת אנימציות לכרטיסים
+        document.querySelectorAll('.benefit-card, .module').forEach(card => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(30px)';
+            card.style.transition = 'all 0.6s ease';
+            observer.observe(card);
+        });
+    </script>
+</body>
+</html>

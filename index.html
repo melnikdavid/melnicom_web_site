@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>מלניקום - קורסים מקצועיים לחברות ויחידים | הדרכות טכנולוגיה ובינה מלאכותית</title>
+    <meta name="description" content="מלניקום מציעה קורסים מקצועיים בבינה מלאכותית, Python, SQL, Power BI, ניהול פרויקטים ועוד. 20 שנות ניסיון בהדרכות לחברות ויחידים.">
+    <meta name="keywords" content="קורסים מקצועיים, בינה מלאכותית, Python, SQL, Power BI, ניהול פרויקטים, הדרכות">
+    <meta name="author" content="מלניקום">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph tags -->
+    <meta property="og:title" content="מלניקום - קורסים מקצועיים לחברות ויחידים">
+    <meta property="og:description" content="20 שנות ניסיון בהדרכות מתקדמות בתחומי הטכנולוגיה, ניהול והבינה המלאכותית">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.melnicom.co.il">
+    <meta property="og:image" content="https://www.melnicom.co.il/images/logo.png">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://www.melnicom.co.il">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "מלניקום",
+      "url": "https://www.melnicom.co.il",
+      "logo": "https://www.melnicom.co.il/images/logo.png",
+      "description": "חברה בעלת 20 שנות ניסיון המתמחה בקורסים מקצועיים ופתרונות הדרכה מתקדמים",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "050-7288800",
+        "contactType": "customer service",
+        "email": "david@melnicom.com"
+      },
+      "founder": {
+        "@type": "Person",
+        "name": "דוד מלניק"
+      },
+      "sameAs": [
+        "https://www.melnicom.co.il"
+      ]
+    }
+    </script>
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="images/logo.png" alt="מלניקום לוגו">
+            </div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#" onclick="showPage('home')">בית</a></li>
+                    <li><a href="#" onclick="showPage('about')">אודותינו</a></li>
+                    <li><a href="#" onclick="showPage('services')">קורסים</a></li>
+                    <li><a href="#" onclick="showPage('contact')">יצירת קשר</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Home Page -->
+    <div id="home" class="page active">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>פתרונות הדרכה מתקדמים</h1>
+                <p>20 שנות ניסיון בהעברת קורסים פרונטאליים לחברות וקורסים דיגיטאליים ליחידים<br>
+                בתחומי הטכנולוגיה, ניהול והבינה המלאכותית</p>
+                <a href="#" onclick="showPage('contact')" class="cta-button">התחל עכשיו</a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about">
+            <div class="container">
+                <h2 class="section-title">אודותינו</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p><strong>מלניקום</strong> היא חברה בעלת 20 שנות ניסיון בעבודה מול ארגונים מובילים, גופים ציבוריים ולקוחות פרטיים, המספקת פתרונות להתייעלות ומצויינות ארגונית.</p>
+                        
+                        <p>אנחנו כאן כדי ללוות אתכם - אנשים, חברות וארגונים ולהקנות לכם כלים וטכנולוגיות לניהול ושיפור הביצועים האישיים והארגוניים.</p>
+                        
+                        <p>אנו מלווים את לקוחותינו ושמים לנגד עיננו כמטרה נעלה את הצלחתכם ע"י מתן פתרונות מקצועיים מותאמים אישית לצרכיכם ויחס אישי ברמה הגבוהה ביותר.</p>
+                    </div>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <div class="stat-number">20+</div>
+                            <div>שנות ניסיון</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">100+</div>
+                            <div>חברות מובילות</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">50+</div>
+                            <div>קורסים שונים</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">1000+</div>
+                            <div>בוגרים מוכשרים</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services">
+            <div class="container">
+                <h2 class="section-title">הקורסים שלנו</h2>
+                <div class="services-grid">
+                    <!-- AI & Management Card -->
+                    <div class="service-card" onclick="showPage('management-courses')">
+                        <div class="service-icon">🧠</div>
+                        <h3>קורסים למנהלים</h3>
+                        <p>הדרכות מתקדמות בתחומי הבינה המלאכותית, בינה עסקית וניהול פרויקטים</p>
+                        <ul class="course-list">
+                            <li onclick="event.stopPropagation(); showCourse('ai-workshop')">• סדנת בינה מלאכותית AI</li>
+                            <li onclick="event.stopPropagation(); showCourse('power-bi')">• Power BI Desktop</li>
+                            <li onclick="event.stopPropagation(); showCourse('sap-bo')">• SAP Business Objects</li>
+                            <li onclick="event.stopPropagation(); showCourse('project-management')">• ניהול פרויקטים</li>
+                            <li onclick="event.stopPropagation(); showCourse('microsoft-project')">• Microsoft Project</li>
+                            <li onclick="event.stopPropagation(); showCourse('systems-analysis')">• ניתוח מערכות</li>
+                        </ul>
+                    </div>
+
+                    <!-- Programming Card -->
+                    <div class="service-card" onclick="showPage('programming-courses')">
+                        <div class="service-icon">💻</div>
+                        <h3>שפות תכנות</h3>
+                        <p>קורסי תכנות מקצועיים לרמות שונות - ממתחילים ועד מתקדמים</p>
+                        <ul class="course-list">
+                            <li onclick="event.stopPropagation(); showCourse('python-beginners')">• Python למתחילים</li>
+                            <li onclick="event.stopPropagation(); showCourse('python-advanced')">• Python מתקדם</li>
+                            <li onclick="event.stopPropagation(); showCourse('python-data')">• Python לניתוח נתונים</li>
+                            <li onclick="event.stopPropagation(); showCourse('sql-server')">• SQL Server</li>
+                            <li onclick="event.stopPropagation(); showCourse('oracle-sql')">• Oracle PL/SQL</li>
+                            <li onclick="event.stopPropagation(); showCourse('vba')">• VBA - אוטומציות לאקסל</li>
+                            <li onclick="event.stopPropagation(); showCourse('excel-advanced')">• אקסל מתקדם</li>
+                        </ul>
+                    </div>
+
+                    <!-- Consulting Card -->
+                    <div class="service-card" onclick="showPage('consulting')">
+                        <div class="service-icon">⚡</div>
+                        <h3>ייעוץ והטמעה</h3>
+                        <p>פתרונות מותאמים אישית לארגונכם</p>
+                        <ul class="course-list">
+                            <li>• ייעוץ ארגוני</li>
+                            <li>• הטמעת מערכות</li>
+                            <li>• פיתוח אוטומציות</li>
+                            <li>• תהליכים עסקיים</li>
+                            <li>• סדנאות מותאמות</li>
+                            <li>• ליווי אישי</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- About Page -->
+    <div id="about" class="page">
+        <section class="about" style="margin-top: 80px;">
+            <div class="container">
+                <h2 class="section-title">אודות מלניקום</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p><strong>מלניקום</strong> היא חברה בעלת 20 שנות ניסיון בעבודה מול ארגונים מובילים, גופים ציבוריים ולקוחות פרטיים, המספקת פתרונות להתייעלות ומצויינות ארגונית.</p>
+                        
+                        <p>אנחנו כאן כדי ללוות אתכם - אנשים, חברות וארגונים ולהקנות לכם כלים וטכנולוגיות לניהול ושיפור הביצועים האישיים והארגוניים.</p>
+                        
+                        <p><strong>השירותים שלנו כוללים:</strong></p>
+                        <ul style="margin: 1rem 0; padding-right: 2rem;">
+                            <li>ייעוץ, הטמעה, פיתוח אוטומציות לתהליכים עסקיים</li>
+                            <li>קורסים דיגיטאליים, קורסים פרונטאליים, סדנאות</li>
+                            <li>ליווי אישי ופתרונות מותאמים אישית</li>
+                        </ul>
+                        
+                        <p>אנו מלווים את לקוחותינו ושמים לנגד עיננו כמטרה נעלה את הצלחתכם ע"י מתן פתרונות מקצועיים מותאמים אישית לצרכיכם ויחס אישי ברמה הגבוהה ביותר.</p>
+                    </div>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <div class="stat-number">20+</div>
+                            <div>שנות ניסיון</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">100+</div>
+                            <div>חברות מובילות</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">50+</div>
+                            <div>קורסים שונים</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">1000+</div>
+                            <div>בוגרים מוכשרים</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Services Page -->
+    <div id="services" class="page">
+        <section class="services" style="margin-top: 80px;">
+            <div class="container">
+                <h2 class="section-title">כל הקורסים שלנו</h2>
+                <div class="services-grid">
+                    <div class="service-card" onclick="showPage('management-courses')">
+                        <div class="service-icon">🧠</div>
+                        <h3>קורסים למנהלים</h3>
+                        <p>הדרכות מתקדמות בתחומי הבינה המלאכותית, בינה עסקית וניהול פרויקטים</p>
+                        <ul class="course-list">
+                            <li onclick="event.stopPropagation(); showCourse('ai-workshop')">• סדנת בינה מלאכותית AI</li>
+                            <li onclick="event.stopPropagation(); showCourse('power-bi')">• Power BI Desktop</li>
+                            <li onclick="event.stopPropagation(); showCourse('sap-bo')">• SAP Business Objects</li>
+                            <li onclick="event.stopPropagation(); showCourse('project-management')">• ניהול פרויקטים</li>
+                            <li onclick="event.stopPropagation(); showCourse('microsoft-project')">• Microsoft Project</li>
+                            <li onclick="event.stopPropagation(); showCourse('systems-analysis')">• ניתוח מערכות</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-card" onclick="showPage('programming-courses')">
+                        <div class="service-icon">💻</div>
+                        <h3>שפות תכנות ואקסל</h3>
+                        <p>קורסי תכנות מקצועיים וכלי עבודה מתקדמים - ממתחילים ועד מתקדמים</p>
+                        <ul class="course-list">
+                            <li onclick="event.stopPropagation(); showCourse('python-beginners')">• Python למתחילים</li>
+                            <li onclick="event.stopPropagation(); showCourse('python-advanced')">• Python מתקדם</li>
+                            <li onclick="event.stopPropagation(); showCourse('python-data')">• Python לניתוח נתונים</li>
+                            <li onclick="event.stopPropagation(); showCourse('sql-server')">• SQL Server</li>
+                            <li onclick="event.stopPropagation(); showCourse('oracle-sql')">• Oracle PL/SQL</li>
+                            <li onclick="event.stopPropagation(); showCourse('vba')">• VBA - אוטומציות לאקסל</li>
+                            <li onclick="event.stopPropagation(); showCourse('excel-advanced')">• אקסל מתקדם</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-card" onclick="showPage('consulting')">
+                        <div class="service-icon">⚡</div>
+                        <h3>ייעוץ והטמעה</h3>
+                        <p>פתרונות מותאמים אישית לארגונכם</p>
+                        <ul class="course-list">
+                            <li>• ייעוץ ארגוני</li>
+                            <li>• הטמעת מערכות</li>
+                            <li>• פיתוח אוטומציות</li>
+                            <li>• תהליכים עסקיים</li>
+                            <li>• סדנאות מותאמות</li>
+                            <li>• ליווי אישי</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Contact Page -->
+    <div id="contact" class="page">
+        <section class="contact" style="margin-top: 80px;">
+            <div class="container">
+                <h2 class="section-title" style="color: white;">יצירת קשר</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3 style="margin-bottom: 2rem; font-size: 1.5rem;">בואו נתחיל לעבוד יחד</h3>
+                        <div class="contact-item">
+                            <span style="font-size: 1.5rem;">👤</span>
+                            <div>
+                                <strong>דוד מלניק</strong><br>
+                                מנכ"ל ומייסד
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span style="font-size: 1.5rem;">📱</span>
+                            <div>
+                                <strong>טלפון:</strong><br>
+                                050-7288800
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span style="font-size: 1.5rem;">✉️</span>
+                            <div>
+                                <strong>אימייל:</strong><br>
+                                david@melnicom.com
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span style="font-size: 1.5rem;">🌐</span>
+                            <div>
+                                <strong>אתר:</strong><br>
+                                www.melnicom.co.il
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form">
+                        <h3 style="margin-bottom: 1.5rem;">שלחו לנו הודעה</h3>
+                        <form action="https://formspree.io/f/mblypopd" method="POST">
+                            <div class="form-group">
+                                <label for="name">שם מלא</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">אימייל</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">טלפון</label>
+                                <input type="tel" id="phone" name="phone">
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">נושא</label>
+                                <input type="text" id="subject" name="_subject" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">הודעה</label>
+                                <textarea id="message" name="message" rows="4" required></textarea>
+                            </div>
+                            <input type="hidden" name="_next" value="#contact">
+                            <input type="hidden" name="_language" value="he">
+                            <button type="submit" class="submit-btn">שלח הודעה</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Course Detail Pages -->
+    <!-- AI Workshop Course -->
+    <div id="ai-workshop" class="page">
+        <div class="course-detail">
+            <div class="container">
+                <a href="#" onclick="showPage('home')" class="back-button">← חזרה לדף הראשי</a>
+                
+                <div class="course-header">
+                    <h1 class="course-title">סדנת בינה מלאכותית AI</h1>
+                    <p class="course-subtitle">למד כיצד לנצל את כוח הבינה המלאכותית בעבודה היומיומית</p>
+                </div>
+
+                <div class="course-content">
+                    <div class="course-info">
+                        <h3>תכנית הלימודים</h3>
+                        <ul class="course-modules">
+                            <li>
+                                <h4>יסודות הבינה המלאכותית</h4>
+                                <p>איך עובדת בינה מלאכותית, מגמות עכשוויות ותחומי יישום</p>
+                            </li>
+                            <li>
+                                <h4>כלי בינה מלאכותית טקסטואלית</h4>
+                                <p>ChatGPT, Claude, Gemini ועוד - שימוש מתקדם ויעיל</p>
+                            </li>
+                            <li>
+                                <h4>כלי בינה מלאכותית ויזואלית</h4>
+                                <p>יצירת תמונות, עיצובים ומצגות עם AI</p>
+                            </li>
+                            <li>
+                                <h4>יצירת מסמכים ומצגות</h4>
+                                <p>אוטומציה של כתיבה, עריכה ויצירת תוכן מקצועי</p>
+                            </li>
+                            <li>
+                                <h4>ניהול פגישות בעזרת AI</h4>
+                                <p>סיכום פגישות אוטומטי, יצירת דוחות ומעקב משימות</p>
+                            </li>
+                            <li>
+                                <h4>תרשימים וויזואליזציה</h4>
+                                <p>יצירת גרפים, תרשימים ונתונים ויזואליים בעזרת AI</p>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="course-sidebar">
+                        <div class="course-price">
+                            <div class="price-label">מחיר הקורס הפרונטאלי</div>
+                            <div class="price-value">₪4,800</div>
+                        </div>
+
+                        <ul class="course-features">
+                            <li><span class="feature-icon">⏱️</span> משך: 8 שעות אקדמאיות</li>
+                            <li><span class="feature-icon">👥</span> קבוצות עד 12 משתתפים</li>
+                            <li><span class="feature-icon">💻</span> כולל חומרי לימוד</li>
+                            <li><span class="feature-icon">🏆</span> תעודת סיום</li>
+                            <li><span class="feature-icon">📞</span> תמיכה 30 יום</li>
+                            <li><span class="feature-icon">🎯</span> תרגול מעשי</li>
+                        </ul>
+
+                        <div class="action-buttons">
+                            <a href="#" onclick="buyCourse('ai-workshop')" class="btn-primary">רכישת קורס דיגיטלי</a>
+                            <a href="#" onclick="contactForCourse('ai-workshop')" class="btn-secondary">הזמנת הדרכה פרונטלית</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 מלניקום - כל הזכויות שמורות | People. Business. Technology.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
